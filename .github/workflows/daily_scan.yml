@@ -1,9 +1,9 @@
-name: Daily Stock Screener Update
+name: Daily HK GGT Screener Update
 
 on:
   schedule:
     - cron: '0 9 * * 1-5' # 17:00 HKT Mon-Fri
-  workflow_dispatch:      # Enables manual "Run workflow" button
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -23,13 +23,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run Screener
+      - name: Run GGT Screener
         run: python scanner.py
 
-      - name: Commit updated data.json
+      - name: Commit updated data and caches
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data.json
-          git diff --quiet && git diff --staged --quiet || git commit -m "Update daily scan data"
+          git add data.json meta_cache.json universe_cache.json
+          git diff --quiet && git diff --staged --quiet || git commit -m "Update daily HK GGT scan data"
           git push
