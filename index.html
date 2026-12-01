@@ -3,48 +3,63 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Minervini & RS Stock Screener</title>
+  <title>HK Stock Connect (港股通) Minervini & Group Screener</title>
   <style>
     :root {
       --bg: #0f172a; --card: #1e293b; --border: #334155;
       --text: #f1f5f9; --muted: #94a3b8;
-      --up: #22c55e; --down: #ef4444; --accent: #38bdf8;
+      --up: #22c55e; --down: #ef4444; --accent: #38bdf8; --warn: #f59e0b;
     }
     * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     body { margin: 0; background: var(--bg); color: var(--text); padding: 20px; }
-    .container { max-width: 1200px; margin: 0 auto; }
-    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
-    h1 { margin: 0; font-size: 1.5rem; }
-    .meta { color: var(--muted); font-size: 0.9rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 20px; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
-    .card-label { color: var(--muted); font-size: 0.85rem; margin-bottom: 6px; }
-    .card-val { font-size: 1.6rem; font-weight: 700; }
-    .up { color: var(--up); } .down { color: var(--down); } .accent { color: var(--accent); }
-    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; align-items: center; }
+    .container { max-width: 1320px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+    h1 { margin: 0; font-size: 1.45rem; }
+    .meta { color: var(--muted); font-size: 0.88rem; }
+    .tabs { display: flex; gap: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+    .card-label { color: var(--muted); font-size: 0.82rem; margin-bottom: 5px; }
+    .card-val { font-size: 1.5rem; font-weight: 700; }
+    .up { color: var(--up); } .down { color: var(--down); } .accent { color: var(--accent); } .warn { color: var(--warn); }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; align-items: center; }
     button, input {
       background: var(--card); color: var(--text); border: 1px solid var(--border);
-      padding: 8px 14px; border-radius: 6px; font-size: 0.9rem; cursor: pointer;
+      padding: 8px 13px; border-radius: 6px; font-size: 0.88rem; cursor: pointer;
     }
     button.active { background: var(--accent); color: #0f172a; font-weight: 600; border-color: var(--accent); }
     button.export-btn { margin-left: auto; background: #16a34a; border-color: #16a34a; font-weight: 600; }
-    table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 10px; overflow: hidden; }
-    th, td { padding: 12px 14px; text-align: right; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
-    th:first-child, td:first-child { text-align: left; }
-    th { background: #162032; color: var(--muted); cursor: pointer; user-select: none; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(56, 189, 248, 0.15); border: 1px solid var(--accent);
+      color: var(--accent); padding: 5px 10px; border-radius: 16px; font-size: 0.84rem;
+    }
+    .pill button { background: none; border: none; color: var(--accent); padding: 0 2px; font-weight: 700; }
+    table { width: 100%; border-collapse: collapse; background: var(--card); }
+    th, td { padding: 10px 12px; text-align: right; border-bottom: 1px solid var(--border); font-size: 0.86rem; white-space: nowrap; }
+    th:first-child, td:first-child, th.left, td.left { text-align: left; }
+    th { background: #162032; color: var(--muted); cursor: pointer; user-select: none; position: sticky; top: 0; }
     tr:hover { background: #263349; }
-    .badge { padding: 3px 8px; border-radius: 12px; font-size: 0.78rem; font-weight: 600; }
+    tr.clickable { cursor: pointer; }
+    .badge { padding: 2px 7px; border-radius: 10px; font-size: 0.74rem; font-weight: 600; margin-left: 5px; }
     .badge-pass { background: rgba(34, 197, 94, 0.2); color: var(--up); }
-    .badge-tight { background: rgba(56, 189, 248, 0.2); color: var(--accent); margin-left: 6px; }
-    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
+    .badge-tight { background: rgba(56, 189, 248, 0.2); color: var(--accent); }
+    .badge-lead { background: rgba(245, 158, 11, 0.2); color: var(--warn); }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; max-height: 72vh; }
+    .hidden { display: none; }
+    .sub { color: var(--muted); font-size: 0.78rem; display: block; }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
       <div>
-        <h1>Stock Screener Dashboard</h1>
+        <h1>HK Stock Connect (港股通) Screener</h1>
         <div class="meta" id="updatedAt">Loading latest scan...</div>
+      </div>
+      <div class="tabs">
+        <button id="tabStocks" class="active" onclick="switchTab('stocks')">Stock Screener</button>
+        <button id="tabGroups" onclick="switchTab('groups')">Industry Groups</button>
       </div>
     </header>
 
@@ -52,116 +67,214 @@
       <div class="card"><div class="card-label">Market Health Score</div><div class="card-val" id="healthScore">--</div><div class="meta" id="regime">--</div></div>
       <div class="card"><div class="card-label">Above 50 SMA</div><div class="card-val" id="above50">--</div></div>
       <div class="card"><div class="card-label">Above 200 SMA</div><div class="card-val" id="above200">--</div></div>
-      <div class="card"><div class="card-label">Minervini 8/8 Pass</div><div class="card-val up" id="passCount">--</div></div>
+      <div class="card"><div class="card-label">Minervini 8/8</div><div class="card-val up" id="passCount">--</div></div>
+      <div class="card"><div class="card-label">Leading Group Leaders</div><div class="card-val warn" id="leaderCount">--</div></div>
     </div>
 
-    <div class="controls">
-      <button class="active" onclick="setFilter('all', this)">All Stocks</button>
-      <button onclick="setFilter('minervini', this)">Minervini 8/8</button>
-      <button onclick="setFilter('rs80', this)">RS ≥ 80</button>
-      <button onclick="setFilter('tight', this)">VCP / Tight</button>
-      <input type="text" id="search" placeholder="Filter ticker..." oninput="render()" />
-      <button class="export-btn" onclick="exportTradingView()">Export TradingView List</button>
+    <!-- STOCK SCREENER VIEW -->
+    <div id="viewStocks">
+      <div class="controls">
+        <button class="active" data-filter="all" onclick="setFilter('all', this)">All GGT</button>
+        <button data-filter="leaders" onclick="setFilter('leaders', this)">Leaders in Leading Groups</button>
+        <button data-filter="minervini" onclick="setFilter('minervini', this)">Minervini 8/8</button>
+        <button data-filter="rs80" onclick="setFilter('rs80', this)">RS ≥ 80</button>
+        <button data-filter="tight" onclick="setFilter('tight', this)">VCP / Tight</button>
+        <input type="text" id="search" placeholder="Search code, name, industry..." oninput="renderStocks()" />
+        <span id="industryPill" class="pill hidden">
+          <span id="industryPillText"></span>
+          <button onclick="clearIndustryFilter()">×</button>
+        </span>
+        <button class="export-btn" onclick="exportTradingView()">Export TradingView</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th onclick="sortStocks('ticker')">Ticker / Name</th>
+              <th class="left" onclick="sortStocks('industry')">Industry</th>
+              <th onclick="sortStocks('group_rank')">Grp #</th>
+              <th onclick="sortStocks('price')">Price</th>
+              <th onclick="sortStocks('chg_pct')">1D %</th>
+              <th onclick="sortStocks('rs_rating')">RS</th>
+              <th onclick="sortStocks('minervini_score')">Trend</th>
+              <th onclick="sortStocks('dist_high_pct')">Off High</th>
+              <th onclick="sortStocks('adr_pct')">ADR %</th>
+              <th onclick="sortStocks('avg_turnover_m')">20D Turn ($M)</th>
+            </tr>
+          </thead>
+          <tbody id="tbodyStocks"></tbody>
+        </table>
+      </div>
     </div>
 
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th onclick="sortBy('ticker')">Ticker</th>
-            <th onclick="sortBy('price')">Price</th>
-            <th onclick="sortBy('chg_pct')">Chg %</th>
-            <th onclick="sortBy('rs_rating')">RS Rating</th>
-            <th onclick="sortBy('minervini_score')">Trend (8)</th>
-            <th onclick="sortBy('dist_high_pct')">Off 52W High</th>
-            <th onclick="sortBy('adr_pct')">ADR %</th>
-            <th onclick="sortBy('vol_ratio')">Vol Ratio</th>
-          </tr>
-        </thead>
-        <tbody id="tbody"></tbody>
-      </table>
+    <!-- INDUSTRY GROUPS VIEW -->
+    <div id="viewGroups" class="hidden">
+      <div class="controls">
+        <input type="text" id="groupSearch" placeholder="Filter industry or sector..." oninput="renderGroups()" />
+        <span class="meta">Click any industry row to view its stocks in the Screener.</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th onclick="sortGroups('rank')">Rank</th>
+              <th class="left" onclick="sortGroups('industry')">Industry / Sector</th>
+              <th onclick="sortGroups('count')">Stocks</th>
+              <th onclick="sortGroups('avg_rs')">Avg RS</th>
+              <th onclick="sortGroups('chg_1w')">1W %</th>
+              <th onclick="sortGroups('chg_1m')">1M %</th>
+              <th onclick="sortGroups('pass_count')">Minervini 8/8</th>
+              <th class="left">Top Stock (RS)</th>
+            </tr>
+          </thead>
+          <tbody id="tbodyGroups"></tbody>
+        </table>
+      </div>
     </div>
   </div>
 
   <script>
     let allStocks = [];
+    let allGroups = [];
     let currentFilter = 'all';
-    let sortKey = 'minervini_score';
-    let sortAsc = false;
+    let selectedIndustry = null;
+    let stockSort = { key: 'minervini_score', asc: false };
+    let groupSort = { key: 'rank', asc: true };
 
     async function loadData() {
       const res = await fetch('data.json?t=' + Date.now());
       const data = await res.json();
-      allStocks = data.stocks;
+      allStocks = data.stocks || [];
+      allGroups = data.groups || [];
 
-      document.getElementById('updatedAt').textContent = `Last updated: ${data.updated_at} | Scanned: ${data.breadth.total_scanned}`;
+      document.getElementById('updatedAt').textContent =
+        `Last updated: ${data.updated_at} | Scanned: ${data.breadth.total_scanned} GGT stocks | ${allGroups.length} industries`;
+
       const hs = document.getElementById('healthScore');
       hs.textContent = `${data.breadth.health_score} / 100`;
-      hs.className = 'card-val ' + (data.breadth.health_score >= 60 ? 'up' : data.breadth.health_score < 40 ? 'down' : 'accent');
+      hs.className = 'card-val ' + (data.breadth.health_score >= 65 ? 'up' : data.breadth.health_score < 40 ? 'down' : 'accent');
       document.getElementById('regime').textContent = data.breadth.regime;
       document.getElementById('above50').textContent = `${data.breadth.pct_above_50}%`;
       document.getElementById('above200').textContent = `${data.breadth.pct_above_200}%`;
       document.getElementById('passCount').textContent = data.breadth.minervini_count;
-      render();
+      document.getElementById('leaderCount').textContent = data.breadth.group_leaders_count;
+
+      renderStocks();
+      renderGroups();
+    }
+
+    function switchTab(tab) {
+      document.getElementById('viewStocks').classList.toggle('hidden', tab !== 'stocks');
+      document.getElementById('viewGroups').classList.toggle('hidden', tab !== 'groups');
+      document.getElementById('tabStocks').classList.toggle('active', tab === 'stocks');
+      document.getElementById('tabGroups').classList.toggle('active', tab === 'groups');
     }
 
     function setFilter(f, btn) {
       currentFilter = f;
-      document.querySelectorAll('.controls button:not(.export-btn)').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('#viewStocks .controls button[data-filter]').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      render();
+      renderStocks();
     }
 
-    function sortBy(key) {
-      if (sortKey === key) sortAsc = !sortAsc;
-      else { sortKey = key; sortAsc = false; }
-      render();
+    function filterByIndustry(ind) {
+      selectedIndustry = ind;
+      document.getElementById('industryPillText').textContent = `Industry: ${ind}`;
+      document.getElementById('industryPill').classList.remove('hidden');
+      switchTab('stocks');
+      renderStocks();
     }
 
-    function getFiltered() {
+    function clearIndustryFilter() {
+      selectedIndustry = null;
+      document.getElementById('industryPill').classList.add('hidden');
+      renderStocks();
+    }
+
+    function sortStocks(key) {
+      stockSort.asc = (stockSort.key === key) ? !stockSort.asc : (key === 'group_rank' || key === 'ticker');
+      stockSort.key = key;
+      renderStocks();
+    }
+
+    function sortGroups(key) {
+      groupSort.asc = (groupSort.key === key) ? !groupSort.asc : (key === 'rank' || key === 'industry');
+      groupSort.key = key;
+      renderGroups();
+    }
+
+    function getFilteredStocks() {
       const q = document.getElementById('search').value.trim().toUpperCase();
       return allStocks.filter(s => {
-        if (q && !s.ticker.toUpperCase().includes(q)) return false;
+        if (selectedIndustry && s.industry !== selectedIndustry) return false;
+        if (q && !(s.ticker.toUpperCase().includes(q) || s.name.toUpperCase().includes(q) || s.industry.toUpperCase().includes(q))) return false;
+        if (currentFilter === 'leaders' && !s.is_group_leader) return false;
         if (currentFilter === 'minervini' && !s.minervini_pass) return false;
         if (currentFilter === 'rs80' && s.rs_rating < 80) return false;
         if (currentFilter === 'tight' && !s.is_tight) return false;
         return true;
       }).sort((a, b) => {
-        const v1 = a[sortKey], v2 = b[sortKey];
-        if (typeof v1 === 'string') return sortAsc ? v1.localeCompare(v2) : v2.localeCompare(v1);
-        return sortAsc ? v1 - v2 : v2 - v1;
+        const v1 = a[stockSort.key], v2 = b[stockSort.key];
+        if (typeof v1 === 'string') return stockSort.asc ? v1.localeCompare(v2) : v2.localeCompare(v1);
+        return stockSort.asc ? v1 - v2 : v2 - v1;
       });
     }
 
-    function render() {
-      const rows = getFiltered();
-      document.getElementById('tbody').innerHTML = rows.map(s => `
+    function renderStocks() {
+      const rows = getFilteredStocks();
+      document.getElementById('tbodyStocks').innerHTML = rows.map(s => `
         <tr>
           <td>
             <strong>${s.ticker}</strong>
-            ${s.minervini_pass ? '<span class="badge badge-pass">PASS</span>' : ''}
+            ${s.is_group_leader ? '<span class="badge badge-lead">LEADER</span>' : ''}
+            ${s.minervini_pass ? '<span class="badge badge-pass">8/8</span>' : ''}
             ${s.is_tight ? '<span class="badge badge-tight">TIGHT</span>' : ''}
+            <span class="sub">${s.name}</span>
           </td>
+          <td class="left">${s.industry}<span class="sub">${s.sector}</span></td>
+          <td class="${s.group_rank <= 20 ? 'up' : ''}">${s.group_rank < 999 ? '#' + s.group_rank : '--'}</td>
           <td>${s.price.toFixed(2)}</td>
           <td class="${s.chg_pct >= 0 ? 'up' : 'down'}">${s.chg_pct >= 0 ? '+' : ''}${s.chg_pct.toFixed(2)}%</td>
           <td class="${s.rs_rating >= 80 ? 'up' : ''}"><strong>${s.rs_rating}</strong></td>
           <td>${s.minervini_score} / 8</td>
           <td class="${s.dist_high_pct > -10 ? 'up' : 'down'}">${s.dist_high_pct.toFixed(1)}%</td>
           <td>${s.adr_pct.toFixed(1)}%</td>
-          <td class="${s.vol_ratio >= 1.5 ? 'up' : ''}">${s.vol_ratio.toFixed(2)}x</td>
+          <td>${s.avg_turnover_m.toFixed(1)}</td>
+        </tr>
+      `).join('');
+    }
+
+    function renderGroups() {
+      const q = document.getElementById('groupSearch').value.trim().toUpperCase();
+      const rows = allGroups.filter(g =>
+        !q || g.industry.toUpperCase().includes(q) || g.sector.toUpperCase().includes(q)
+      ).sort((a, b) => {
+        const v1 = a[groupSort.key], v2 = b[groupSort.key];
+        if (typeof v1 === 'string') return groupSort.asc ? v1.localeCompare(v2) : v2.localeCompare(v1);
+        return groupSort.asc ? v1 - v2 : v2 - v1;
+      });
+
+      document.getElementById('tbodyGroups').innerHTML = rows.map(g => `
+        <tr class="clickable" onclick="filterByIndustry('${g.industry.replace(/'/g, "\\'")}')">
+          <td><strong>#${g.rank}</strong></td>
+          <td class="left"><strong>${g.industry}</strong><span class="sub">${g.sector}</span></td>
+          <td>${g.count}</td>
+          <td class="${g.avg_rs >= 70 ? 'up' : g.avg_rs < 40 ? 'down' : ''}"><strong>${g.avg_rs.toFixed(1)}</strong></td>
+          <td class="${g.chg_1w >= 0 ? 'up' : 'down'}">${g.chg_1w >= 0 ? '+' : ''}${g.chg_1w.toFixed(2)}%</td>
+          <td class="${g.chg_1m >= 0 ? 'up' : 'down'}">${g.chg_1m >= 0 ? '+' : ''}${g.chg_1m.toFixed(2)}%</td>
+          <td class="${g.pass_count > 0 ? 'up' : ''}">${g.pass_count}</td>
+          <td class="left"><strong>${g.top_ticker}</strong> ${g.top_name} <span class="up">(RS ${g.top_rs})</span></td>
         </tr>
       `).join('');
     }
 
     function exportTradingView() {
-      const list = getFiltered().map(s => {
-        if (s.ticker.endsWith('.HK')) return 'HKEX:' + parseInt(s.ticker.replace('.HK', ''), 10);
-        return s.ticker;
-      }).join(',');
+      const list = getFilteredStocks().map(s => 'HKEX:' + parseInt(s.ticker.replace('.HK', ''), 10)).join(',');
       const blob = new Blob([list], { type: 'text/plain' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
-      a.download = `tradingview_${currentFilter}.txt`;
+      a.download = `hk_ggt_${currentFilter}.txt`;
       a.click();
     }
 
