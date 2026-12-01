@@ -1,23 +1,93 @@
 import json
+import os
+import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone, timedelta
+
+import akshare as ak
 import numpy as np
 import pandas as pd
 import yfinance as yf
 
-# Configure your universe (default: HKEX leaders; swap to US tickers if needed)
 BENCHMARK = "^HSI"
-TICKERS = [
-    "0700.HK", "9988.HK", "3690.HK", "1810.HK", "0005.HK",
-    "1299.HK", "0941.HK", "0388.HK", "1211.HK", "9618.HK",
-    "9999.HK", "0883.HK", "2899.HK", "1818.HK", "1787.HK",
-    "0981.HK", "2020.HK", "2318.HK", "0939.HK", "1398.HK",
-    "0027.HK", "0669.HK", "2269.HK", "9888.HK", "9868.HK",
-    "2015.HK", "9880.HK", "2276.HK", "2800.HK", "3033.HK"
-]
+UNIVERSE_CACHE = "universe_cache.json"
+META_CACHE = "meta_cache.json"
+BATCH_SIZE = 80
+
+
+def load_json(path: str, default):
+    if os.path.exists(path):
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            pass
+    return default
+
+
+def save_json(path: str, payload):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+
+
+def fetch_ggt_universe() -> dict[str, str]:
+    """Fetch full Southbound Stock Connect (港股通) list via AkShare; fallback to cache."""
+    try:
+        df = ak.stock_hk_ggt_components_em()
+        code_col = next(c for c in df.columns if "代码" in c or "code" in c.lower())
+        name_col = next(c for c in df.columns if "名称" in c or "name" in c.lower())
+        universe = {}
+        for _, row in df.iterrows():
+            raw_code = str(row[code_col]).strip()
+            if not raw_code.isdigit():
+                continue
+            yf_ticker = f"{int(raw_code):04d}.HK"
+            universe[yf_ticker] = str(row[name_col]).strip()
+        if len(universe) >= 100:
+            save_json(UNIVERSE_CACHE, universe)
+            print(f"Fetched {len(universe)} GGT constituents from AkShare.")
+            return universe
+    except Exception as e:
+        print(f"AkShare GGT fetch failed ({e}); loading cached universe.")
+
+    cached = load_json(UNIVERSE_CACHE, {})
+    if cached:
+        print(f"Loaded {len(cached)} tickers from {UNIVERSE_CACHE}.")
+        return cached
+    raise RuntimeError("Failed to fetch GGT list and no universe_cache.json found.")
+
+
+def fetch_single_meta(ticker: str) -> tuple[str, dict]:
+    try:
+        info = yf.Ticker(ticker).info or {}
+        return ticker, {
+            "sector": info.get("sector") or "Unclassified",
+            "industry": info.get("industry") or info.get("sector") or "Unclassified",
+            "en_name": info.get("shortName") or "",
+        }
+    except Exception:
+        return ticker, {"sector": "Unclassified", "industry": "Unclassified", "en_name": ""}
+
+
+def update_metadata_cache(tickers: list[str]) -> dict[str, dict]:
+    """Fetch sector/industry only for tickers missing from meta_cache.json."""
+    cache = load_json(META_CACHE, {})
+    missing = [t for t in tickers if t not in cache or cache[t].get("industry") == "Unclassified"]
+    if not missing:
+        return cache
+
+    print(f"Fetching sector/industry metadata for {len(missing)} new/unclassified tickers...")
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        futures = {ex.submit(fetch_single_meta, t): t for t in missing}
+        for fut in as_completed(futures):
+            t, meta = fut.result()
+            cache[t] = meta
+
+    save_json(META_CACHE, cache)
+    return cache
 
 
 def calc_weighted_rs(close: pd.Series) -> float:
-    """IBD-style weighted 12-month performance (40% 3M, 20% 6M, 20% 9M, 20% 12M)."""
     if len(close) < 252:
         return np.nan
     c = close.iloc[-1]
@@ -28,8 +98,8 @@ def calc_weighted_rs(close: pd.Series) -> float:
     return 0.4 * r3 + 0.2 * r6 + 0.2 * r9 + 0.2 * r12
 
 
-def analyze_stock(ticker: str, df: pd.DataFrame) -> dict | None:
-    if df is None or len(df) < 210:
+def analyze_stock(ticker: str, name: str, meta: dict, df: pd.DataFrame) -> dict | None:
+    if df is None or df.empty:
         return None
 
     df = df.dropna(subset=["Close", "High", "Low", "Volume"]).copy()
@@ -42,8 +112,12 @@ def analyze_stock(ticker: str, df: pd.DataFrame) -> dict | None:
     vol = df["Volume"]
 
     price = float(close.iloc[-1])
-    prev_close = float(close.iloc[-2])
-    chg_pct = ((price / prev_close) - 1) * 100
+    if price <= 0:
+        return None
+
+    chg_1d = ((price / float(close.iloc[-2])) - 1) * 100
+    chg_1w = ((price / float(close.iloc[-6])) - 1) * 100 if len(close) >= 6 else 0.0
+    chg_1m = ((price / float(close.iloc[-22])) - 1) * 100 if len(close) >= 22 else 0.0
 
     sma50 = float(close.rolling(50).mean().iloc[-1])
     sma150 = float(close.rolling(150).mean().iloc[-1])
@@ -55,19 +129,16 @@ def analyze_stock(ticker: str, df: pd.DataFrame) -> dict | None:
     dist_high_pct = ((price / high_52w) - 1) * 100
     above_low_pct = ((price / low_52w) - 1) * 100
 
-    # 20-day Average Daily Range %
     adr_pct = float((((high / low) - 1) * 100).tail(20).mean())
 
-    # Tightness / VCP proxy: 10-day range vs 20-day range
     range_10 = (high.tail(10).max() - low.tail(10).min()) / price
     range_20 = (high.tail(20).max() - low.tail(20).min()) / price
     is_tight = bool(range_10 < 0.08 and range_10 < range_20 * 0.75)
 
-    # Volume ratio vs 20-day average
     avg_vol_20 = float(vol.tail(20).mean())
     vol_ratio = float(vol.iloc[-1] / avg_vol_20) if avg_vol_20 > 0 else 0.0
+    avg_turnover_m = float((close * vol).tail(20).mean() / 1e6)  # HK$ Millions
 
-    # Minervini Trend Template (7 price/MA checks; RS check added after universe ranking)
     checks = {
         "above_150_200": price > sma150 and price > sma200,
         "ma150_above_200": sma150 > sma200,
@@ -80,36 +151,104 @@ def analyze_stock(ticker: str, df: pd.DataFrame) -> dict | None:
 
     return {
         "ticker": ticker,
+        "name": name,
+        "sector": meta.get("sector", "Unclassified"),
+        "industry": meta.get("industry", "Unclassified"),
         "price": round(price, 2),
-        "chg_pct": round(chg_pct, 2),
-        "sma50": round(sma50, 2),
-        "sma200": round(sma200, 2),
+        "chg_pct": round(chg_1d, 2),
+        "chg_1w": round(chg_1w, 2),
+        "chg_1m": round(chg_1m, 2),
         "above_50": price > sma50,
         "above_200": price > sma200,
         "dist_high_pct": round(dist_high_pct, 2),
         "adr_pct": round(adr_pct, 2),
         "vol_ratio": round(vol_ratio, 2),
+        "avg_turnover_m": round(avg_turnover_m, 1),
         "is_tight": is_tight,
         "raw_rs": calc_weighted_rs(close),
         "base_checks": sum(checks.values()),
     }
 
 
+def download_in_batches(tickers: list[str]) -> dict[str, pd.DataFrame]:
+    data_map = {}
+    for i in range(0, len(tickers), BATCH_SIZE):
+        batch = tickers[i : i + BATCH_SIZE]
+        print(f"Downloading batch {i // BATCH_SIZE + 1}/{(len(tickers) - 1) // BATCH_SIZE + 1} ({len(batch)} tickers)...")
+        try:
+            raw = yf.download(
+                batch,
+                period="15mo",
+                group_by="ticker",
+                auto_adjust=True,
+                threads=True,
+                progress=False,
+            )
+            if len(batch) == 1:
+                data_map[batch[0]] = raw
+            else:
+                for t in batch:
+                    if t in raw.columns.get_level_values(0):
+                        data_map[t] = raw[t]
+        except Exception as e:
+            print(f"Batch download error: {e}")
+        time.sleep(0.5)
+    return data_map
+
+
+def build_group_rankings(stocks: list[dict]) -> list[dict]:
+    """Aggregate stocks by industry to compute group rankings (like xang1234/stock-screener)."""
+    grouped: dict[str, list[dict]] = {}
+    for s in stocks:
+        ind = s["industry"]
+        if not ind or ind == "Unclassified":
+            continue
+        grouped.setdefault(ind, []).append(s)
+
+    groups = []
+    for ind, members in grouped.items():
+        members_sorted = sorted(members, key=lambda x: (x["rs_rating"], x["minervini_score"]), reverse=True)
+        top = members_sorted[0]
+        groups.append({
+            "industry": ind,
+            "sector": top["sector"],
+            "count": len(members),
+            "avg_rs": round(float(np.mean([m["rs_rating"] for m in members])), 1),
+            "chg_1w": round(float(np.mean([m["chg_1w"] for m in members])), 2),
+            "chg_1m": round(float(np.mean([m["chg_1m"] for m in members])), 2),
+            "pass_count": sum(m["minervini_pass"] for m in members),
+            "top_ticker": top["ticker"],
+            "top_name": top["name"],
+            "top_rs": top["rs_rating"],
+        })
+
+    # Prioritize groups with >= 3 stocks, then sort by avg_rs descending
+    groups.sort(key=lambda g: (g["count"] >= 3, g["avg_rs"], g["chg_1m"]), reverse=True)
+
+    rank_lookup = {}
+    for idx, g in enumerate(groups, start=1):
+        g["rank"] = idx
+        rank_lookup[g["industry"]] = idx
+
+    for s in stocks:
+        s["group_rank"] = rank_lookup.get(s["industry"], 999)
+
+    return groups
+
+
 def main():
-    all_symbols = list(dict.fromkeys([BENCHMARK] + TICKERS))
-    raw = yf.download(all_symbols, period="15mo", group_by="ticker", auto_adjust=True, progress=False)
+    universe = fetch_ggt_universe()
+    tickers = list(universe.keys())
+    meta_cache = update_metadata_cache(tickers)
+    price_map = download_in_batches(tickers)
 
     results = []
-    for t in TICKERS:
-        try:
-            df = raw[t] if len(all_symbols) > 1 else raw
-            item = analyze_stock(t, df)
-            if item:
-                results.append(item)
-        except Exception as e:
-            print(f"Skipping {t}: {e}")
+    for t in tickers:
+        item = analyze_stock(t, universe[t], meta_cache.get(t, {}), price_map.get(t))
+        if item:
+            results.append(item)
 
-    # Compute RS Rating (1-99 percentile across scanned universe)
+    # Compute RS Rating (1-99 percentile across full GGT universe)
     valid_rs = [r["raw_rs"] for r in results if not np.isnan(r["raw_rs"])]
     for r in results:
         if np.isnan(r["raw_rs"]) or not valid_rs:
@@ -122,9 +261,16 @@ def main():
         del r["raw_rs"]
         del r["base_checks"]
 
+    groups = build_group_rankings(results)
+
+    # Flag Leaders in Leading Groups (Top 20 groups, RS >= 80, 20D Avg Turnover >= HK$30M)
+    for r in results:
+        r["is_group_leader"] = bool(
+            r["group_rank"] <= 20 and r["rs_rating"] >= 80 and r["avg_turnover_m"] >= 30.0
+        )
+
     results.sort(key=lambda x: (x["minervini_score"], x["rs_rating"]), reverse=True)
 
-    # Market Breadth & Health Score (0-100)
     total = len(results) or 1
     pct_above_50 = round(sum(r["above_50"] for r in results) / total * 100, 1)
     pct_above_200 = round(sum(r["above_200"] for r in results) / total * 100, 1)
@@ -146,15 +292,16 @@ def main():
             "pct_above_50": pct_above_50,
             "pct_above_200": pct_above_200,
             "minervini_count": sum(r["minervini_pass"] for r in results),
+            "group_leaders_count": sum(r["is_group_leader"] for r in results),
             "health_score": health_score,
             "regime": regime,
         },
+        "groups": groups,
         "stocks": results,
     }
 
-    with open("data.json", "w", encoding="utf-8") as f:
-        json.dump(output, f, indent=2)
-    print(f"Saved {len(results)} stocks to data.json | Health Score: {health_score}")
+    save_json("data.json", output)
+    print(f"Done: {len(results)} stocks, {len(groups)} groups | Health: {health_score}")
 
 
 if __name__ == "__main__":
