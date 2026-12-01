@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minervini & RS Stock Screener</title>
+  <style>
+    :root {
+      --bg: #0f172a; --card: #1e293b; --border: #334155;
+      --text: #f1f5f9; --muted: #94a3b8;
+      --up: #22c55e; --down: #ef4444; --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); padding: 20px; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+    h1 { margin: 0; font-size: 1.5rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+    .card-label { color: var(--muted); font-size: 0.85rem; margin-bottom: 6px; }
+    .card-val { font-size: 1.6rem; font-weight: 700; }
+    .up { color: var(--up); } .down { color: var(--down); } .accent { color: var(--accent); }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; align-items: center; }
+    button, input {
+      background: var(--card); color: var(--text); border: 1px solid var(--border);
+      padding: 8px 14px; border-radius: 6px; font-size: 0.9rem; cursor: pointer;
+    }
+    button.active { background: var(--accent); color: #0f172a; font-weight: 600; border-color: var(--accent); }
+    button.export-btn { margin-left: auto; background: #16a34a; border-color: #16a34a; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 10px; overflow: hidden; }
+    th, td { padding: 12px 14px; text-align: right; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
+    th:first-child, td:first-child { text-align: left; }
+    th { background: #162032; color: var(--muted); cursor: pointer; user-select: none; }
+    tr:hover { background: #263349; }
+    .badge { padding: 3px 8px; border-radius: 12px; font-size: 0.78rem; font-weight: 600; }
+    .badge-pass { background: rgba(34, 197, 94, 0.2); color: var(--up); }
+    .badge-tight { background: rgba(56, 189, 248, 0.2); color: var(--accent); margin-left: 6px; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Stock Screener Dashboard</h1>
+        <div class="meta" id="updatedAt">Loading latest scan...</div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card"><div class="card-label">Market Health Score</div><div class="card-val" id="healthScore">--</div><div class="meta" id="regime">--</div></div>
+      <div class="card"><div class="card-label">Above 50 SMA</div><div class="card-val" id="above50">--</div></div>
+      <div class="card"><div class="card-label">Above 200 SMA</div><div class="card-val" id="above200">--</div></div>
+      <div class="card"><div class="card-label">Minervini 8/8 Pass</div><div class="card-val up" id="passCount">--</div></div>
+    </div>
+
+    <div class="controls">
+      <button class="active" onclick="setFilter('all', this)">All Stocks</button>
+      <button onclick="setFilter('minervini', this)">Minervini 8/8</button>
+      <button onclick="setFilter('rs80', this)">RS ≥ 80</button>
+      <button onclick="setFilter('tight', this)">VCP / Tight</button>
+      <input type="text" id="search" placeholder="Filter ticker..." oninput="render()" />
+      <button class="export-btn" onclick="exportTradingView()">Export TradingView List</button>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th onclick="sortBy('ticker')">Ticker</th>
+            <th onclick="sortBy('price')">Price</th>
+            <th onclick="sortBy('chg_pct')">Chg %</th>
+            <th onclick="sortBy('rs_rating')">RS Rating</th>
+            <th onclick="sortBy('minervini_score')">Trend (8)</th>
+            <th onclick="sortBy('dist_high_pct')">Off 52W High</th>
+            <th onclick="sortBy('adr_pct')">ADR %</th>
+            <th onclick="sortBy('vol_ratio')">Vol Ratio</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    let allStocks = [];
+    let currentFilter = 'all';
+    let sortKey = 'minervini_score';
+    let sortAsc = false;
+
+    async function loadData() {
+      const res = await fetch('data.json?t=' + Date.now());
+      const data = await res.json();
+      allStocks = data.stocks;
+
+      document.getElementById('updatedAt').textContent = `Last updated: ${data.updated_at} | Scanned: ${data.breadth.total_scanned}`;
+      const hs = document.getElementById('healthScore');
+      hs.textContent = `${data.breadth.health_score} / 100`;
+      hs.className = 'card-val ' + (data.breadth.health_score >= 60 ? 'up' : data.breadth.health_score < 40 ? 'down' : 'accent');
+      document.getElementById('regime').textContent = data.breadth.regime;
+      document.getElementById('above50').textContent = `${data.breadth.pct_above_50}%`;
+      document.getElementById('above200').textContent = `${data.breadth.pct_above_200}%`;
+      document.getElementById('passCount').textContent = data.breadth.minervini_count;
+      render();
+    }
+
+    function setFilter(f, btn) {
+      currentFilter = f;
+      document.querySelectorAll('.controls button:not(.export-btn)').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      render();
+    }
+
+    function sortBy(key) {
+      if (sortKey === key) sortAsc = !sortAsc;
+      else { sortKey = key; sortAsc = false; }
+      render();
+    }
+
+    function getFiltered() {
+      const q = document.getElementById('search').value.trim().toUpperCase();
+      return allStocks.filter(s => {
+        if (q && !s.ticker.toUpperCase().includes(q)) return false;
+        if (currentFilter === 'minervini' && !s.minervini_pass) return false;
+        if (currentFilter === 'rs80' && s.rs_rating < 80) return false;
+        if (currentFilter === 'tight' && !s.is_tight) return false;
+        return true;
+      }).sort((a, b) => {
+        const v1 = a[sortKey], v2 = b[sortKey];
+        if (typeof v1 === 'string') return sortAsc ? v1.localeCompare(v2) : v2.localeCompare(v1);
+        return sortAsc ? v1 - v2 : v2 - v1;
+      });
+    }
+
+    function render() {
+      const rows = getFiltered();
+      document.getElementById('tbody').innerHTML = rows.map(s => `
+        <tr>
+          <td>
+            <strong>${s.ticker}</strong>
+            ${s.minervini_pass ? '<span class="badge badge-pass">PASS</span>' : ''}
+            ${s.is_tight ? '<span class="badge badge-tight">TIGHT</span>' : ''}
+          </td>
+          <td>${s.price.toFixed(2)}</td>
+          <td class="${s.chg_pct >= 0 ? 'up' : 'down'}">${s.chg_pct >= 0 ? '+' : ''}${s.chg_pct.toFixed(2)}%</td>
+          <td class="${s.rs_rating >= 80 ? 'up' : ''}"><strong>${s.rs_rating}</strong></td>
+          <td>${s.minervini_score} / 8</td>
+          <td class="${s.dist_high_pct > -10 ? 'up' : 'down'}">${s.dist_high_pct.toFixed(1)}%</td>
+          <td>${s.adr_pct.toFixed(1)}%</td>
+          <td class="${s.vol_ratio >= 1.5 ? 'up' : ''}">${s.vol_ratio.toFixed(2)}x</td>
+        </tr>
+      `).join('');
+    }
+
+    function exportTradingView() {
+      const list = getFiltered().map(s => {
+        if (s.ticker.endsWith('.HK')) return 'HKEX:' + parseInt(s.ticker.replace('.HK', ''), 10);
+        return s.ticker;
+      }).join(',');
+      const blob = new Blob([list], { type: 'text/plain' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `tradingview_${currentFilter}.txt`;
+      a.click();
+    }
+
+    loadData();
+  </script>
+</body>
+</html>
