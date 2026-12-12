@@ -1,0 +1,2502 @@
+{
+  "1211.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Manufacturers",
+    "en_name": "BYD COMPANY"
+  },
+  "6693.HK": {
+    "sector": "Basic Materials",
+    "industry": "Gold",
+    "en_name": "CHIFENG GOLD"
+  },
+  "0700.HK": {
+    "sector": "Communication Services",
+    "industry": "Internet Content & Information",
+    "en_name": "TENCENT"
+  },
+  "1177.HK": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "en_name": "SBP GROUP"
+  },
+  "1810.HK": {
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "en_name": "XIAOMI-W"
+  },
+  "3690.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Internet Retail",
+    "en_name": "MEITUAN-W"
+  },
+  "2015.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Manufacturers",
+    "en_name": "LI AUTO-W"
+  },
+  "9988.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Internet Retail",
+    "en_name": "BABA-W"
+  },
+  "0175.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Manufacturers",
+    "en_name": "GEELY AUTO"
+  },
+  "9868.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Manufacturers",
+    "en_name": "XPENG-W"
+  },
+  "9866.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Manufacturers",
+    "en_name": "NIO-SW"
+  },
+  "2269.HK": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "en_name": "WUXI BIO"
+  },
+  "2333.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Manufacturers",
+    "en_name": "GWMOTOR"
+  },
+  "0981.HK": {
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "en_name": "SMIC"
+  },
+  "1347.HK": {
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "en_name": "HUA HONG GRACE"
+  },
+  "2359.HK": {
+    "sector": "Healthcare",
+    "industry": "Diagnostics & Research",
+    "en_name": "WUXI APPTEC"
+  },
+  "6160.HK": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "en_name": "BEONE MEDICINES"
+  },
+  "1801.HK": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "en_name": "INNOVENT BIO"
+  },
+  "1093.HK": {
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - General",
+    "en_name": "CSPC PHARMA"
+  },
+  "3692.HK": {
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - Specialty & Generic",
+    "en_name": "HANSOH PHARMA"
+  },
+  "9926.HK": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "en_name": "AKESO"
+  },
+  "1024.HK": {
+    "sector": "Communication Services",
+    "industry": "Internet Content & Information",
+    "en_name": "KUAISHOU-W"
+  },
+  "9618.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Internet Retail",
+    "en_name": "JD-SW"
+  },
+  "9999.HK": {
+    "sector": "Communication Services",
+    "industry": "Electronic Gaming & Multimedia",
+    "en_name": "NTES"
+  },
+  "9888.HK": {
+    "sector": "Communication Services",
+    "industry": "Internet Content & Information",
+    "en_name": "BIDU-W"
+  },
+  "9626.HK": {
+    "sector": "Communication Services",
+    "industry": "Internet Content & Information",
+    "en_name": "BILIBILI-W"
+  },
+  "9992.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Leisure",
+    "en_name": "POP MART"
+  },
+  "9961.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Travel Services",
+    "en_name": "TRIP.COM-S"
+  },
+  "2628.HK": {
+    "sector": "Financial Services",
+    "industry": "Insurance - Life",
+    "en_name": "CHINA LIFE"
+  },
+  "2318.HK": {
+    "sector": "Financial Services",
+    "industry": "Insurance - Life",
+    "en_name": "PING AN"
+  },
+  "1299.HK": {
+    "sector": "Financial Services",
+    "industry": "Insurance - Life",
+    "en_name": "AIA"
+  },
+  "0388.HK": {
+    "sector": "Financial Services",
+    "industry": "Financial Data & Stock Exchanges",
+    "en_name": "HKEX"
+  },
+  "0005.HK": {
+    "sector": "Financial Services",
+    "industry": "Banks - Diversified",
+    "en_name": "HSBC HOLDINGS"
+  },
+  "0939.HK": {
+    "sector": "Financial Services",
+    "industry": "Banks - Diversified",
+    "en_name": "CCB"
+  },
+  "1398.HK": {
+    "sector": "Financial Services",
+    "industry": "Banks - Diversified",
+    "en_name": "ICBC"
+  },
+  "3968.HK": {
+    "sector": "Financial Services",
+    "industry": "Banks - Regional",
+    "en_name": "CM BANK"
+  },
+  "0883.HK": {
+    "sector": "Energy",
+    "industry": "Oil & Gas E&P",
+    "en_name": "CNOOC"
+  },
+  "0857.HK": {
+    "sector": "Energy",
+    "industry": "Oil & Gas Integrated",
+    "en_name": "PETROCHINA"
+  },
+  "0386.HK": {
+    "sector": "Energy",
+    "industry": "Oil & Gas Integrated",
+    "en_name": "SINOPEC CORP"
+  },
+  "1088.HK": {
+    "sector": "Energy",
+    "industry": "Thermal Coal",
+    "en_name": "CHINA SHENHUA"
+  },
+  "1818.HK": {
+    "sector": "Basic Materials",
+    "industry": "Gold",
+    "en_name": "ZHAOJIN MINING"
+  },
+  "1787.HK": {
+    "sector": "Basic Materials",
+    "industry": "Gold",
+    "en_name": "SD GOLD"
+  },
+  "3993.HK": {
+    "sector": "Basic Materials",
+    "industry": "Other Industrial Metals & Mining",
+    "en_name": "CMOC"
+  },
+  "2899.HK": {
+    "sector": "Basic Materials",
+    "industry": "Gold",
+    "en_name": "ZIJIN MINING"
+  },
+  "2600.HK": {
+    "sector": "Basic Materials",
+    "industry": "Aluminum",
+    "en_name": "CHALCO"
+  },
+  "1378.HK": {
+    "sector": "Basic Materials",
+    "industry": "Aluminum",
+    "en_name": "CHINAHONGQIAO"
+  },
+  "0941.HK": {
+    "sector": "Communication Services",
+    "industry": "Telecom Services",
+    "en_name": "CHINA MOBILE"
+  },
+  "0762.HK": {
+    "sector": "Communication Services",
+    "industry": "Telecom Services",
+    "en_name": "CHINA UNICOM"
+  },
+  "0992.HK": {
+    "sector": "Technology",
+    "industry": "Computer Hardware",
+    "en_name": "LENOVO GROUP"
+  },
+  "0728.HK": {
+    "sector": "Communication Services",
+    "industry": "Telecom Services",
+    "en_name": "CHINA TELECOM"
+  },
+  "2018.HK": {
+    "sector": "Technology",
+    "industry": "Communication Equipment",
+    "en_name": "AAC TECH"
+  },
+  "2382.HK": {
+    "sector": "Technology",
+    "industry": "Electronic Components",
+    "en_name": "SUNNY OPTICAL"
+  },
+  "0285.HK": {
+    "sector": "Technology",
+    "industry": "Electronic Components",
+    "en_name": "BYD ELECTRONIC"
+  },
+  "2331.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Leisure",
+    "en_name": "LI NING"
+  },
+  "2020.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Leisure",
+    "en_name": "ANTA SPORTS"
+  },
+  "1929.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Luxury Goods",
+    "en_name": "CHOW TAI FOOK"
+  },
+  "9633.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Beverages - Non-Alcoholic",
+    "en_name": "NONGFU SPRING"
+  },
+  "0291.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Beverages - Brewers",
+    "en_name": "CHINA RES BEER"
+  },
+  "2319.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Packaged Foods",
+    "en_name": "MENGNIU DAIRY"
+  },
+  "6862.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Restaurants",
+    "en_name": "HAIDILAO"
+  },
+  "1109.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "CHINA RES LAND"
+  },
+  "0688.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "CHINA OVERSEAS"
+  },
+  "1997.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "WHARF REIC"
+  },
+  "0016.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "SHK PPT"
+  },
+  "1919.HK": {
+    "sector": "Industrials",
+    "industry": "Marine Shipping",
+    "en_name": "COSCO SHIP HOLD"
+  },
+  "0002.HK": {
+    "sector": "Utilities",
+    "industry": "Utilities - Regulated Electric",
+    "en_name": "CLP HOLDINGS"
+  },
+  "0001.HK": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "en_name": "CKH HOLDINGS"
+  },
+  "0003.HK": {
+    "sector": "Utilities",
+    "industry": "Utilities - Regulated Gas",
+    "en_name": "HK & CHINA GAS"
+  },
+  "0004.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "WHARF HOLDINGS"
+  },
+  "0006.HK": {
+    "sector": "Utilities",
+    "industry": "Utilities - Independent Power Producers",
+    "en_name": "POWER ASSETS"
+  },
+  "0008.HK": {
+    "sector": "Communication Services",
+    "industry": "Telecom Services",
+    "en_name": "PCCW"
+  },
+  "0007.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": "0007.HK,0P00009RP5,0"
+  },
+  "0010.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "HANG LUNG GROUP"
+  },
+  "0012.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Diversified",
+    "en_name": "HENDERSON LAND"
+  },
+  "0009.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0014.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "HYSAN DEV"
+  },
+  "0013.HK": {
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - Specialty & Generic",
+    "en_name": "HUTCHMED"
+  },
+  "0011.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0015.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0017.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Diversified",
+    "en_name": "NEW WORLD DEV"
+  },
+  "0018.HK": {
+    "sector": "Communication Services",
+    "industry": "Publishing",
+    "en_name": "ORIENTAL M G"
+  },
+  "0019.HK": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "en_name": "SWIRE PACIFIC A"
+  },
+  "0020.HK": {
+    "sector": "Technology",
+    "industry": "Software - Application",
+    "en_name": "SENSETIME-W"
+  },
+  "0022.HK": {
+    "sector": "Basic Materials",
+    "industry": "Building Materials",
+    "en_name": "MEXAN"
+  },
+  "0023.HK": {
+    "sector": "Financial Services",
+    "industry": "Banks - Regional",
+    "en_name": "BANK OF E ASIA"
+  },
+  "0021.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "GREAT CHI HLDGS"
+  },
+  "0024.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0025.HK": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "en_name": "CHEVALIER INT'L"
+  },
+  "0026.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Diversified",
+    "en_name": "CHINA MOTOR BUS"
+  },
+  "0027.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Resorts & Casinos",
+    "en_name": "GALAXY ENT"
+  },
+  "0028.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "TIAN AN"
+  },
+  "0029.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "DYNAMIC HOLD"
+  },
+  "0030.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Specialty Retail",
+    "en_name": "YNBY INTL"
+  },
+  "0032.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Education & Training Services",
+    "en_name": "CROSS-HAR(HOLD)"
+  },
+  "0031.HK": {
+    "sector": "Technology",
+    "industry": "Electronic Components",
+    "en_name": "CHINA AEROSPACE"
+  },
+  "0033.HK": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "en_name": "INTL GENIUS"
+  },
+  "0034.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "KOWLOON DEV"
+  },
+  "0035.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "FE CONSORT INTL"
+  },
+  "0037.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "FE HOTELS"
+  },
+  "0036.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "FE HLDGS INTL"
+  },
+  "0039.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Grocery Stores",
+    "en_name": "CH BEIDAHUANG"
+  },
+  "0038.HK": {
+    "sector": "Industrials",
+    "industry": "Farm & Heavy Construction Machinery",
+    "en_name": "FIRST TRACTOR"
+  },
+  "0040.HK": {
+    "sector": "Technology",
+    "industry": "Electronic Components",
+    "en_name": "GOLD PEAK"
+  },
+  "0041.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Diversified",
+    "en_name": "GREAT EAGLE H"
+  },
+  "0042.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Lodging",
+    "en_name": "NE ELECTRIC"
+  },
+  "0043.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0045.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Lodging",
+    "en_name": "HK&S HOTELS"
+  },
+  "0046.HK": {
+    "sector": "Technology",
+    "industry": "Information Technology Services",
+    "en_name": "COMPUTER & TECH"
+  },
+  "0048.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Textile Manufacturing",
+    "en_name": "C AUTO INT DECO"
+  },
+  "0047.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0044.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0050.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Diversified",
+    "en_name": "HK FERRY (HOLD)"
+  },
+  "0051.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "HARBOUR CENTRE"
+  },
+  "0049.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0052.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Restaurants",
+    "en_name": "FAIRWOOD HOLD"
+  },
+  "0054.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0053.HK": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "en_name": "GUOCO GROUP"
+  },
+  "0055.HK": {
+    "sector": "Industrials",
+    "industry": "Specialty Business Services",
+    "en_name": "NEWAY GROUP"
+  },
+  "0056.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0057.HK": {
+    "sector": "Industrials",
+    "industry": "Specialty Industrial Machinery",
+    "en_name": "CHEN HSONG HOLD"
+  },
+  "0058.HK": {
+    "sector": "Basic Materials",
+    "industry": "Building Materials",
+    "en_name": "SUNWAY INT'L"
+  },
+  "0061.HK": {
+    "sector": "Basic Materials",
+    "industry": "Coking Coal",
+    "en_name": "GREEN LEADER"
+  },
+  "0062.HK": {
+    "sector": "Industrials",
+    "industry": "Railroads",
+    "en_name": "TRANSPORT INT'L"
+  },
+  "0059.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "SKYFAME REALTY"
+  },
+  "0060.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Food Distribution",
+    "en_name": "HK FOOD INV"
+  },
+  "0063.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "CHI ASIA VALLEY"
+  },
+  "0065.HK": {
+    "sector": "Energy",
+    "industry": "Thermal Coal",
+    "en_name": "GRAND OCEAN AR"
+  },
+  "0064.HK": {
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "en_name": "GET NICE"
+  },
+  "0066.HK": {
+    "sector": "Industrials",
+    "industry": "Railroads",
+    "en_name": "MTR CORPORATION"
+  },
+  "0068.HK": {
+    "sector": "Technology",
+    "industry": "Software - Application",
+    "en_name": "MANYCORE TECH"
+  },
+  "0069.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Lodging",
+    "en_name": "SHANGRI-LA ASIA"
+  },
+  "0067.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0071.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Travel Services",
+    "en_name": "MIRAMAR HOTEL"
+  },
+  "0073.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Food Distribution",
+    "en_name": "ASIAN CITRUS"
+  },
+  "0072.HK": {
+    "sector": "Communication Services",
+    "industry": "Advertising Agencies",
+    "en_name": "META MEDIA"
+  },
+  "0070.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Resorts & Casinos",
+    "en_name": "RICH GOLDMAN"
+  },
+  "0075.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "Y.T. REALTY"
+  },
+  "0074.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0076.HK": {
+    "sector": "Technology",
+    "industry": "Electronic Components",
+    "en_name": "ELATE HOLDINGS"
+  },
+  "0078.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Lodging",
+    "en_name": "REGAL INT'L"
+  },
+  "0079.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Lodging",
+    "en_name": "CENTURY LEGEND"
+  },
+  "0080.HK": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "en_name": "CAI CORP"
+  },
+  "0077.HK": {
+    "sector": "Industrials",
+    "industry": "Railroads",
+    "en_name": "AMS TRANSPORT"
+  },
+  "0081.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "CH OVS G OCEANS"
+  },
+  "0082.HK": {
+    "sector": "Communication Services",
+    "industry": "Electronic Gaming & Multimedia",
+    "en_name": "CRAZY SPORTS"
+  },
+  "0083.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "SINO LAND"
+  },
+  "0084.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Luxury Goods",
+    "en_name": "STELUX HOLDINGS"
+  },
+  "0086.HK": {
+    "sector": "Financial Services",
+    "industry": "Credit Services",
+    "en_name": "SUN HUNG KAI CO"
+  },
+  "0085.HK": {
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "en_name": "CE HUADA TECH"
+  },
+  "0087.HK": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "en_name": "SWIRE PACIFIC B"
+  },
+  "0089.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "TAI SANG LAND"
+  },
+  "0090.HK": {
+    "sector": "Utilities",
+    "industry": "Utilities - Renewable",
+    "en_name": "PUXING ENERGY"
+  },
+  "0088.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "TAI CHEUNG HOLD"
+  },
+  "0092.HK": {
+    "sector": "Energy",
+    "industry": "Oil & Gas Midstream",
+    "en_name": "CHAMPION TECH"
+  },
+  "0093.HK": {
+    "sector": "Financial Services",
+    "industry": "Credit Services",
+    "en_name": "ZERO FINTECH"
+  },
+  "0095.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "LVGEM CHINA"
+  },
+  "0094.HK": {
+    "sector": "Basic Materials",
+    "industry": "Lumber & Wood Production",
+    "en_name": "GREENHEART GP"
+  },
+  "0091.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0097.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Department Stores",
+    "en_name": "HENDERSON INV"
+  },
+  "0098.HK": {
+    "sector": "Basic Materials",
+    "industry": "Aluminum",
+    "en_name": "XINGFA ALUM"
+  },
+  "0096.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Parts",
+    "en_name": "YUSEI"
+  },
+  "0100.HK": {
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "en_name": "MINIMAX-W"
+  },
+  "0099.HK": {
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "en_name": "WONG'S INT'L"
+  },
+  "0101.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "HANG LUNG PPT"
+  },
+  "0104.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Specialty Retail",
+    "en_name": "ASIA COMM HOLD"
+  },
+  "0103.HK": {
+    "sector": "Basic Materials",
+    "industry": "Steel",
+    "en_name": "SHOUGANG CENT"
+  },
+  "0102.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0105.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "ASSO INT HOTELS"
+  },
+  "0106.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "LANDSEA MGMT"
+  },
+  "0109.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0107.HK": {
+    "sector": "Industrials",
+    "industry": "Infrastructure Operations",
+    "en_name": "SICHUAN EXPRESS"
+  },
+  "0108.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "SR MEDICAL"
+  },
+  "0110.HK": {
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "en_name": "CHINA FORTUNE"
+  },
+  "0112.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0114.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Leisure",
+    "en_name": "HERALD HOLD"
+  },
+  "0113.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Luxury Goods",
+    "en_name": "DICKSON CONCEPT"
+  },
+  "0111.HK": {
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "en_name": "CINDA INTL HLDG"
+  },
+  "0115.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "GRAND FIELD GP"
+  },
+  "0117.HK": {
+    "sector": "Technology",
+    "industry": "Electronic Components",
+    "en_name": "EYANG HOLDINGS"
+  },
+  "0119.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "POLY PROPERTY"
+  },
+  "0121.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0122.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "CROCODILE"
+  },
+  "0120.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Diversified",
+    "en_name": "COSMOPOL INT'L"
+  },
+  "0123.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "YUEXIU PROPERTY"
+  },
+  "0124.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "GD LAND"
+  },
+  "0125.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Luxury Goods",
+    "en_name": "SUN HING VISION"
+  },
+  "0127.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Diversified",
+    "en_name": "CHINESE EST H"
+  },
+  "0126.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Restaurants",
+    "en_name": "CARRIANNA"
+  },
+  "0128.HK": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "en_name": "ENM HOLDINGS"
+  },
+  "0129.HK": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "en_name": "ASIA STANDARD"
+  },
+  "0130.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Apparel Manufacturing",
+    "en_name": "MOISELLE INT'L"
+  },
+  "0116.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Luxury Goods",
+    "en_name": "CHOW SANG SANG"
+  },
+  "0118.HK": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "en_name": "COSMOS MACH"
+  },
+  "0132.HK": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "en_name": "HING YIP HLDGS"
+  },
+  "0131.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "CHEUK NANG HOLD"
+  },
+  "0133.HK": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "en_name": "CHINA MERCHANTS"
+  },
+  "0135.HK": {
+    "sector": "Energy",
+    "industry": "Oil & Gas Refining & Marketing",
+    "en_name": "KUNLUN ENERGY"
+  },
+  "0137.HK": {
+    "sector": "Industrials",
+    "industry": "Marine Shipping",
+    "en_name": "JINHUI HOLDINGS"
+  },
+  "0136.HK": {
+    "sector": "Communication Services",
+    "industry": "Entertainment",
+    "en_name": "CHINA RUYI"
+  },
+  "0134.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0138.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto & Truck Dealerships",
+    "en_name": "CCT FORTIS"
+  },
+  "0143.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0141.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0142.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Packaged Foods",
+    "en_name": "FIRST PACIFIC"
+  },
+  "0139.HK": {
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "en_name": "SMART FISH"
+  },
+  "0140.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0145.HK": {
+    "sector": "Industrials",
+    "industry": "Building Products & Equipment",
+    "en_name": "CCIAM FUTURE EN"
+  },
+  "0144.HK": {
+    "sector": "Industrials",
+    "industry": "Marine Shipping",
+    "en_name": "CHINA MER PORT"
+  },
+  "0146.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Textile Manufacturing",
+    "en_name": "TAI PING CARPET"
+  },
+  "0147.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "IB SETTLEMENT"
+  },
+  "0149.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Diversified",
+    "en_name": "CH AGRI-PROD EX"
+  },
+  "0150.HK": {
+    "sector": "Communication Services",
+    "industry": "Internet Content & Information",
+    "en_name": "HYPEBEAST"
+  },
+  "0148.HK": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "en_name": "KINGBOARD HLDG"
+  },
+  "0152.HK": {
+    "sector": "Industrials",
+    "industry": "Infrastructure Operations",
+    "en_name": "SHENZHEN INT'L"
+  },
+  "0153.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0151.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Packaged Foods",
+    "en_name": "WANT WANT CHINA"
+  },
+  "0154.HK": {
+    "sector": "Industrials",
+    "industry": "Waste Management",
+    "en_name": "BE ENVIRONMENT"
+  },
+  "0157.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Household & Personal Products",
+    "en_name": "NATURAL BEAUTY"
+  },
+  "0156.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Restaurants",
+    "en_name": "LIPPO CHINA RES"
+  },
+  "0158.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "MELBOURNE ENT"
+  },
+  "0161.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0159.HK": {
+    "sector": "Basic Materials",
+    "industry": "Steel",
+    "en_name": "BROCKMAN MINING"
+  },
+  "0155.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0160.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "HON KWOK LAND"
+  },
+  "0162.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Department Stores",
+    "en_name": "CENTURY GINWA"
+  },
+  "0164.HK": {
+    "sector": "Communication Services",
+    "industry": "Advertising Agencies",
+    "en_name": "CHINA BAOLI TEC"
+  },
+  "0165.HK": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "en_name": "CHINA EB LTD"
+  },
+  "0163.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "EMPEROR INT'L"
+  },
+  "0168.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Beverages - Brewers",
+    "en_name": "TSINGTAO BREW"
+  },
+  "0166.HK": {
+    "sector": "Basic Materials",
+    "industry": "Other Industrial Metals & Mining",
+    "en_name": "NEW TIMES CORP"
+  },
+  "0169.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Resorts & Casinos",
+    "en_name": "WANDA HOTEL DEV"
+  },
+  "0167.HK": {
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "en_name": "IDT INT'L-500"
+  },
+  "0170.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0172.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0171.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "SILVER GRANT"
+  },
+  "0173.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "K. WAH INT'L"
+  },
+  "0174.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "GEMINI INV"
+  },
+  "0177.HK": {
+    "sector": "Industrials",
+    "industry": "Infrastructure Operations",
+    "en_name": "JIANGSU EXPRESS"
+  },
+  "0178.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Specialty Retail",
+    "en_name": "SA SA INT'L"
+  },
+  "0179.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Parts",
+    "en_name": "JOHNSON ELEC H"
+  },
+  "0181.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Lodging",
+    "en_name": "FUJIAN HOLDINGS"
+  },
+  "0180.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Leisure",
+    "en_name": "KADER HOLDINGS"
+  },
+  "0176.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0183.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "WINFULL GP"
+  },
+  "0182.HK": {
+    "sector": "Utilities",
+    "industry": "Utilities - Renewable",
+    "en_name": "CONCORD NE"
+  },
+  "0184.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Lodging",
+    "en_name": "KECK SENG INV"
+  },
+  "0185.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "ZENSUN ENT"
+  },
+  "0187.HK": {
+    "sector": "Industrials",
+    "industry": "Specialty Industrial Machinery",
+    "en_name": "JINGCHENG MAC"
+  },
+  "0186.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "NIMBLE HOLDINGS"
+  },
+  "0190.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0188.HK": {
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "en_name": "SUNWAH KINGSWAY"
+  },
+  "0189.HK": {
+    "sector": "Basic Materials",
+    "industry": "Chemicals",
+    "en_name": "DONGYUE GROUP"
+  },
+  "0191.HK": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "en_name": "LAI SUN INT'L"
+  },
+  "0193.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Lodging",
+    "en_name": "CAPITAL ESTATE"
+  },
+  "0192.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0194.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "LIU CHONG HING"
+  },
+  "0196.HK": {
+    "sector": "Energy",
+    "industry": "Oil & Gas Equipment & Services",
+    "en_name": "HONGHUA GROUP"
+  },
+  "0197.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Food Distribution",
+    "en_name": "HENG TAI"
+  },
+  "0198.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0199.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Lodging",
+    "en_name": "ITC NEOCLOUD"
+  },
+  "0195.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0200.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Resorts & Casinos",
+    "en_name": "MELCO INT'L DEV"
+  },
+  "0201.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Lodging",
+    "en_name": "MAGNIFICENT"
+  },
+  "0205.HK": {
+    "sector": "Communication Services",
+    "industry": "Advertising Agencies",
+    "en_name": "BFB HEALTH"
+  },
+  "0206.HK": {
+    "sector": "Energy",
+    "industry": "Oil & Gas Equipment & Services",
+    "en_name": "CM-ENERGY"
+  },
+  "0202.HK": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "en_name": "EVERCHINA INT'L"
+  },
+  "0204.HK": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "en_name": "CAPITAL REALM"
+  },
+  "0203.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0207.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0208.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0209.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Leisure",
+    "en_name": "POLY XVERSE IT"
+  },
+  "0211.HK": {
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "en_name": "STYLAND HOLD"
+  },
+  "0210.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Footwear & Accessories",
+    "en_name": "DAPHNE INT'L"
+  },
+  "0212.HK": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "en_name": "NANYANG HOLD"
+  },
+  "0213.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Footwear & Accessories",
+    "en_name": "NATIONAL ELEC H"
+  },
+  "0214.HK": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "en_name": "ASIA ORIENT"
+  },
+  "0216.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "CHINNEY INV"
+  },
+  "0215.HK": {
+    "sector": "Communication Services",
+    "industry": "Telecom Services",
+    "en_name": "HUTCHTEL HK"
+  },
+  "0217.HK": {
+    "sector": "Financial Services",
+    "industry": "Credit Services",
+    "en_name": "CHINA CHENGTONG"
+  },
+  "0218.HK": {
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "en_name": "SWHYHK"
+  },
+  "0219.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Lodging",
+    "en_name": "SHUNHO PROPERTY"
+  },
+  "0221.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0222.HK": {
+    "sector": "Financial Services",
+    "industry": "Insurance - Property & Casualty",
+    "en_name": "MIN XIN HOLD"
+  },
+  "0223.HK": {
+    "sector": "Communication Services",
+    "industry": "Advertising Agencies",
+    "en_name": "ELIFE HLDGS"
+  },
+  "0220.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Beverages - Non-Alcoholic",
+    "en_name": "U-PRESID CHINA"
+  },
+  "0224.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "PIONEER GLOBAL"
+  },
+  "0229.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Furnishings, Fixtures & Appliances",
+    "en_name": "RAYMOND IND"
+  },
+  "0226.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0227.HK": {
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "en_name": "FIRST SHANGHAI"
+  },
+  "0225.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "POKFULAM"
+  },
+  "0228.HK": {
+    "sector": "Energy",
+    "industry": "Oil & Gas Integrated",
+    "en_name": "CHINA ENERGY"
+  },
+  "0230.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0232.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0231.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0233.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0236.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Beverages - Brewers",
+    "en_name": "SAN MIGUEL HK"
+  },
+  "0235.HK": {
+    "sector": "Financial Services",
+    "industry": "Credit Services",
+    "en_name": "CSC HOLDINGS"
+  },
+  "0234.HK": {
+    "sector": "Financial Services",
+    "industry": "Mortgage Finance",
+    "en_name": "NEW CENTURY GP"
+  },
+  "0237.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "SAFETY GODOWN"
+  },
+  "0239.HK": {
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - Specialty & Generic",
+    "en_name": "PAK FAH YEOW"
+  },
+  "0238.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0240.HK": {
+    "sector": "Industrials",
+    "industry": "Engineering & Construction",
+    "en_name": "BUILD KING HOLD"
+  },
+  "0243.HK": {
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "en_name": "QPL INT'L"
+  },
+  "0244.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Department Stores",
+    "en_name": "SINCERE"
+  },
+  "0241.HK": {
+    "sector": "Healthcare",
+    "industry": "Pharmaceutical Retailers",
+    "en_name": "ALI HEALTH"
+  },
+  "0245.HK": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "en_name": "CHINA VERED FIN"
+  },
+  "0242.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Diversified",
+    "en_name": "SHUN TAK HOLD"
+  },
+  "0248.HK": {
+    "sector": "Technology",
+    "industry": "Communication Equipment",
+    "en_name": "HKC INT'L HOLD"
+  },
+  "0247.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "TST PROPERTIES"
+  },
+  "0246.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0250.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0254.HK": {
+    "sector": "Industrials",
+    "industry": "Rental & Leasing Services",
+    "en_name": "NUR HOLDINGS"
+  },
+  "0252.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Packaging & Containers",
+    "en_name": "SE ASIA PPT"
+  },
+  "0251.HK": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "en_name": "SEA HOLDINGS"
+  },
+  "0253.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Lodging",
+    "en_name": "SHUNHO HOLDINGS"
+  },
+  "0249.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0256.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Luxury Goods",
+    "en_name": "CITYCHAMP"
+  },
+  "0255.HK": {
+    "sector": "Industrials",
+    "industry": "Metal Fabrication",
+    "en_name": "LUNG KEE"
+  },
+  "0257.HK": {
+    "sector": "Industrials",
+    "industry": "Waste Management",
+    "en_name": "EB ENVIRONMENT"
+  },
+  "0258.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Diversified",
+    "en_name": "TOMSON GROUP"
+  },
+  "0260.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0259.HK": {
+    "sector": "Technology",
+    "industry": "Electronic Components",
+    "en_name": "YEEBO (INT'L H)"
+  },
+  "0261.HK": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "en_name": "GBA HOLDINGS"
+  },
+  "0262.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "DESON DEV INT'L"
+  },
+  "0263.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0264.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Footwear & Accessories",
+    "en_name": "CN INT DEV CORP"
+  },
+  "0265.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "GANGYU SERVICES"
+  },
+  "0266.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "TIAN TECK LAND"
+  },
+  "0267.HK": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "en_name": "CITIC"
+  },
+  "0269.HK": {
+    "sector": "Industrials",
+    "industry": "Infrastructure Operations",
+    "en_name": "CRTG"
+  },
+  "0268.HK": {
+    "sector": "Technology",
+    "industry": "Software - Application",
+    "en_name": "KINGDEE INT'L"
+  },
+  "0271.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "ASIASEC PPT"
+  },
+  "0270.HK": {
+    "sector": "Utilities",
+    "industry": "Utilities - Regulated Water",
+    "en_name": "GUANGDONG INV"
+  },
+  "0272.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "SHUI ON LAND"
+  },
+  "0273.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0274.HK": {
+    "sector": "Basic Materials",
+    "industry": "Gold",
+    "en_name": "RA SILK ROAD"
+  },
+  "0277.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "TERN PROPERTIES"
+  },
+  "0275.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0278.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0276.HK": {
+    "sector": "Basic Materials",
+    "industry": "Coking Coal",
+    "en_name": "MONGOLIA ENERGY"
+  },
+  "0279.HK": {
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "en_name": "ARTA TECHFIN"
+  },
+  "0280.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Luxury Goods",
+    "en_name": "KING FOOK HOLD"
+  },
+  "0281.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0282.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0289.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Department Stores",
+    "en_name": "WING ON CO"
+  },
+  "0288.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Packaged Foods",
+    "en_name": "WH GROUP"
+  },
+  "0287.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "WINFAIR INV"
+  },
+  "0284.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0283.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0286.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0290.HK": {
+    "sector": "Financial Services",
+    "industry": "Financial Conglomerates",
+    "en_name": "GOFINTECH QUANT"
+  },
+  "0292.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0293.HK": {
+    "sector": "Industrials",
+    "industry": "Airlines",
+    "en_name": "CATHAY PAC AIR"
+  },
+  "0295.HK": {
+    "sector": "Utilities",
+    "industry": "Utilities - Renewable",
+    "en_name": "KONG SUN HOLD"
+  },
+  "0294.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Apparel Manufacturing",
+    "en_name": "YANGTZEKIANG"
+  },
+  "0296.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Resorts & Casinos",
+    "en_name": "EMPEROR E HOTEL"
+  },
+  "0298.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "CHUANG'S CHINA"
+  },
+  "0297.HK": {
+    "sector": "Basic Materials",
+    "industry": "Agricultural Inputs",
+    "en_name": "SINOFERT"
+  },
+  "0299.HK": {
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "en_name": "GLORY SUN LAND"
+  },
+  "0300.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Furnishings, Fixtures & Appliances",
+    "en_name": "MIDEA GROUP"
+  },
+  "0301.HK": {
+    "sector": "Basic Materials",
+    "industry": "Specialty Chemicals",
+    "en_name": "SANVO CHEMICALS"
+  },
+  "0302.HK": {
+    "sector": "Communication Services",
+    "industry": "Electronic Gaming & Multimedia",
+    "en_name": "CMGE"
+  },
+  "0305.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Parts",
+    "en_name": "WULING MOTORS"
+  },
+  "0306.HK": {
+    "sector": "Industrials",
+    "industry": "Railroads",
+    "en_name": "KWOON CHUNG BUS"
+  },
+  "0303.HK": {
+    "sector": "Technology",
+    "industry": "Communication Equipment",
+    "en_name": "VTECH HOLDINGS"
+  },
+  "0304.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0307.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0308.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Leisure",
+    "en_name": "CHINA TRAVEL HK"
+  },
+  "0309.HK": {
+    "sector": "Industrials",
+    "industry": "Specialty Business Services",
+    "en_name": "XH NEWS MEDIA"
+  },
+  "0310.HK": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "en_name": "PROSP INV HOLD"
+  },
+  "0311.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Apparel Manufacturing",
+    "en_name": "LUEN THAI"
+  },
+  "0312.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Department Stores",
+    "en_name": "SHIRBLE STORE"
+  },
+  "0313.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "RICHLY FIELD"
+  },
+  "0314.HK": {
+    "sector": "Healthcare",
+    "industry": "Medical Distribution",
+    "en_name": "SIPAI HEALTH"
+  },
+  "0315.HK": {
+    "sector": "Communication Services",
+    "industry": "Telecom Services",
+    "en_name": "SMARTONE TELE"
+  },
+  "0316.HK": {
+    "sector": "Industrials",
+    "industry": "Marine Shipping",
+    "en_name": "OOIL"
+  },
+  "0317.HK": {
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense",
+    "en_name": "COMEC"
+  },
+  "0318.HK": {
+    "sector": "Technology",
+    "industry": "Information Technology Services",
+    "en_name": "VONGROUP"
+  },
+  "0321.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Textile Manufacturing",
+    "en_name": "TEXWINCA HOLD"
+  },
+  "0320.HK": {
+    "sector": "Industrials",
+    "industry": "Electrical Equipment & Parts",
+    "en_name": "CTGL"
+  },
+  "0319.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0322.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Packaged Foods",
+    "en_name": "TINGYI"
+  },
+  "0323.HK": {
+    "sector": "Basic Materials",
+    "industry": "Steel",
+    "en_name": "MAANSHAN IRON"
+  },
+  "0325.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Leisure",
+    "en_name": "BLOKS"
+  },
+  "0326.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "CHINA STAR ENT"
+  },
+  "0324.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0327.HK": {
+    "sector": "Industrials",
+    "industry": "Business Equipment & Supplies",
+    "en_name": "PAX GLOBAL"
+  },
+  "0329.HK": {
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "en_name": "OCI INTL"
+  },
+  "0330.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Apparel Retail",
+    "en_name": "ESPRIT HOLDINGS"
+  },
+  "0328.HK": {
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "en_name": "ALCO HOLDINGS"
+  },
+  "0332.HK": {
+    "sector": "Energy",
+    "industry": "Oil & Gas Integrated",
+    "en_name": "YUANHENG GAS"
+  },
+  "0331.HK": {
+    "sector": "Industrials",
+    "industry": "Engineering & Construction",
+    "en_name": "FSE LIFESTYLE"
+  },
+  "0333.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Apparel Manufacturing",
+    "en_name": "TOP FORM INT'L"
+  },
+  "0334.HK": {
+    "sector": "Technology",
+    "industry": "Electronic Components",
+    "en_name": "CH DISPLAY OPT"
+  },
+  "0336.HK": {
+    "sector": "Basic Materials",
+    "industry": "Specialty Chemicals",
+    "en_name": "HUABAO INTL"
+  },
+  "0337.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "GREENLAND HK"
+  },
+  "0335.HK": {
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "en_name": "UPBEST GROUP"
+  },
+  "0338.HK": {
+    "sector": "Energy",
+    "industry": "Oil & Gas Refining & Marketing",
+    "en_name": "SHANGHAI PECHEM"
+  },
+  "0339.HK": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "en_name": "WEBX HOLDING"
+  },
+  "0340.HK": {
+    "sector": "Basic Materials",
+    "industry": "Gold",
+    "en_name": "TONGGUAN GOLD"
+  },
+  "0341.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Restaurants",
+    "en_name": "CAFE DE CORAL H"
+  },
+  "0342.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0343.HK": {
+    "sector": "Communication Services",
+    "industry": "Publishing",
+    "en_name": "CULTURECOM HOLD"
+  },
+  "0346.HK": {
+    "sector": "Energy",
+    "industry": "Oil & Gas Integrated",
+    "en_name": "YANCHANG PETRO"
+  },
+  "0345.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Packaged Foods",
+    "en_name": "VITASOY INT'L"
+  },
+  "0344.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0347.HK": {
+    "sector": "Basic Materials",
+    "industry": "Steel",
+    "en_name": "ANGANG STEEL"
+  },
+  "0348.HK": {
+    "sector": "Healthcare",
+    "industry": "Pharmaceutical Retailers",
+    "en_name": "CHINAHEALTHWISE"
+  },
+  "0349.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0351.HK": {
+    "sector": "Industrials",
+    "industry": "Marine Shipping",
+    "en_name": "ASIA ENERGY LOG"
+  },
+  "0352.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "FORTUNE SUN"
+  },
+  "0350.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0353.HK": {
+    "sector": "Energy",
+    "industry": "Oil & Gas Equipment & Services",
+    "en_name": "ENERGY INTINV"
+  },
+  "0354.HK": {
+    "sector": "Technology",
+    "industry": "Information Technology Services",
+    "en_name": "CHINASOFT INT'L"
+  },
+  "0356.HK": {
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "en_name": "DT CAPITAL"
+  },
+  "0355.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Diversified",
+    "en_name": "CENTURY C INT'L"
+  },
+  "0358.HK": {
+    "sector": "Basic Materials",
+    "industry": "Copper",
+    "en_name": "JIANGXI COPPER"
+  },
+  "0359.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0357.HK": {
+    "sector": "Industrials",
+    "industry": "Airports & Air Services",
+    "en_name": "MEILAN AIRPORT"
+  },
+  "0361.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Leisure",
+    "en_name": "HANFORT DEV H"
+  },
+  "0360.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Parts",
+    "en_name": "NEW FOCUS AUTO"
+  },
+  "0363.HK": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "en_name": "SHANGHAI IND H"
+  },
+  "0364.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0362.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0365.HK": {
+    "sector": "Industrials",
+    "industry": "Specialty Industrial Machinery",
+    "en_name": "SINO ICT"
+  },
+  "0366.HK": {
+    "sector": "Basic Materials",
+    "industry": "Building Materials",
+    "en_name": "LUKS GROUP (VN)"
+  },
+  "0369.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "en_name": "WING TAI PPT"
+  },
+  "0368.HK": {
+    "sector": "Industrials",
+    "industry": "Engineering & Construction",
+    "en_name": "SUPERLAND GROUP"
+  },
+  "0370.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Specialty Retail",
+    "en_name": "HK ROBOTICS"
+  },
+  "0367.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "CHUANG'S INT'L"
+  },
+  "0371.HK": {
+    "sector": "Utilities",
+    "industry": "Utilities - Regulated Water",
+    "en_name": "BJ ENT WATER"
+  },
+  "0373.HK": {
+    "sector": "Financial Services",
+    "industry": "Credit Services",
+    "en_name": "ALLIED GROUP"
+  },
+  "0372.HK": {
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "en_name": "PT INTL DEV"
+  },
+  "0375.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Apparel Retail",
+    "en_name": "YGM TRADING"
+  },
+  "0374.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Packaged Foods",
+    "en_name": "FOUR SEAS MER"
+  },
+  "0377.HK": {
+    "sector": "Basic Materials",
+    "industry": "Specialty Chemicals",
+    "en_name": "CHINA HUAJUN GP"
+  },
+  "0376.HK": {
+    "sector": "Financial Services",
+    "industry": "Insurance - Life",
+    "en_name": "YUNFENG FIN"
+  },
+  "0378.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0379.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Specialty Retail",
+    "en_name": "EG LEASING"
+  },
+  "0381.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Leisure",
+    "en_name": "AOM INT'L-NEW"
+  },
+  "0380.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Home Improvement Retail",
+    "en_name": "CHINA PIPE"
+  },
+  "0383.HK": {
+    "sector": "Healthcare",
+    "industry": "Medical Care Facilities",
+    "en_name": "TIANAN MEDICARE"
+  },
+  "0382.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Education & Training Services",
+    "en_name": "EDVANTAGE GROUP"
+  },
+  "0385.HK": {
+    "sector": "Industrials",
+    "industry": "Engineering & Construction",
+    "en_name": "CHINNEY ALLI"
+  },
+  "0387.HK": {
+    "sector": "Industrials",
+    "industry": "Specialty Industrial Machinery",
+    "en_name": "LEEPORT(HOLD)"
+  },
+  "0384.HK": {
+    "sector": "Utilities",
+    "industry": "Utilities - Regulated Gas",
+    "en_name": "CHINA GAS HOLD"
+  },
+  "0389.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Beverages - Wineries & Distilleries",
+    "en_name": "TONTINE WINES"
+  },
+  "0390.HK": {
+    "sector": "Industrials",
+    "industry": "Engineering & Construction",
+    "en_name": "CHINA RAILWAY"
+  },
+  "0391.HK": {
+    "sector": "Communication Services",
+    "industry": "Entertainment",
+    "en_name": "MEI AH ENTER"
+  },
+  "0393.HK": {
+    "sector": "Industrials",
+    "industry": "Consulting Services",
+    "en_name": "GLORIOUS SUN"
+  },
+  "0392.HK": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "en_name": "BEIJING ENT"
+  },
+  "0395.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0398.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Luxury Goods",
+    "en_name": "ORIENTAL WATCH"
+  },
+  "0396.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Furnishings, Fixtures & Appliances",
+    "en_name": "HING LEE (HK)"
+  },
+  "0397.HK": {
+    "sector": "Financial Services",
+    "industry": "Financial Conglomerates",
+    "en_name": "MINERVA GROUP"
+  },
+  "0394.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0399.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Specialty Retail",
+    "en_name": "STARCOIN GROUP"
+  },
+  "0400.HK": {
+    "sector": "Technology",
+    "industry": "Electronics & Computer Distribution",
+    "en_name": "INGDAN"
+  },
+  "0403.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Packaging & Containers",
+    "en_name": "STARLITE HOLD"
+  },
+  "0402.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0401.HK": {
+    "sector": "Healthcare",
+    "industry": "Medical Distribution",
+    "en_name": "WANJIA GROUP"
+  },
+  "0405.HK": {
+    "sector": "Real Estate",
+    "industry": "REIT - Office",
+    "en_name": "YUEXIU REIT"
+  },
+  "0406.HK": {
+    "sector": "Industrials",
+    "industry": "Engineering & Construction",
+    "en_name": "YAU LEE HOLD"
+  },
+  "0407.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0404.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0408.HK": {
+    "sector": "Basic Materials",
+    "industry": "Specialty Chemicals",
+    "en_name": "YIP'S CHEMICAL"
+  },
+  "0411.HK": {
+    "sector": "Consumer Defensive",
+    "industry": "Packaged Foods",
+    "en_name": "LAM SOON (HK)"
+  },
+  "0410.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "SOHO CHINA"
+  },
+  "0409.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0412.HK": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "en_name": "SDHG"
+  },
+  "0413.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Leisure",
+    "en_name": "SC HOLDINGS"
+  },
+  "0416.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0417.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Luxury Goods",
+    "en_name": "TSE SUI LUEN"
+  },
+  "0414.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0419.HK": {
+    "sector": "Healthcare",
+    "industry": "Health Information Services",
+    "en_name": "AIROBO PLATFORM"
+  },
+  "0415.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0420.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Textile Manufacturing",
+    "en_name": "FOUNTAIN SET"
+  },
+  "0418.HK": {
+    "sector": "Technology",
+    "industry": "Software - Application",
+    "en_name": "FOUNDER HOLD"
+  },
+  "0422.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Recreational Vehicles",
+    "en_name": "VMEP HOLDINGS"
+  },
+  "0424.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0425.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Parts",
+    "en_name": "MINTH GROUP"
+  },
+  "0421.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0423.HK": {
+    "sector": "Communication Services",
+    "industry": "Publishing",
+    "en_name": "HKET HOLDINGS"
+  },
+  "0428.HK": {
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "en_name": "COCOON HOLDINGS"
+  },
+  "0426.HK": {
+    "sector": "Communication Services",
+    "industry": "Publishing",
+    "en_name": "ONE MEDIA GROUP"
+  },
+  "0427.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0432.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "PCPD"
+  },
+  "0429.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0431.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0430.HK": {
+    "sector": "Real Estate",
+    "industry": "Real Estate Services",
+    "en_name": "ORIENTAL EXPL"
+  },
+  "0434.HK": {
+    "sector": "Communication Services",
+    "industry": "Electronic Gaming & Multimedia",
+    "en_name": "BOYAA"
+  },
+  "0433.HK": {
+    "sector": "Basic Materials",
+    "industry": "Chemicals",
+    "en_name": "NORTH MINING"
+  },
+  "0435.HK": {
+    "sector": "Real Estate",
+    "industry": "REIT - Diversified",
+    "en_name": "SUNLIGHT REIT"
+  },
+  "0436.HK": {
+    "sector": "Industrials",
+    "industry": "Waste Management",
+    "en_name": "NU ENVIRO"
+  },
+  "0438.HK": {
+    "sector": "Technology",
+    "industry": "Solar",
+    "en_name": "IRICO NEWENERGY"
+  },
+  "0437.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0439.HK": {
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense",
+    "en_name": "GENESIS SCALE"
+  },
+  "0440.HK": {
+    "sector": "Financial Services",
+    "industry": "Banks - Regional",
+    "en_name": "DAH SING"
+  },
+  "0441.HK": {
+    "sector": "Unclassified",
+    "industry": "Unclassified",
+    "en_name": ""
+  },
+  "0442.HK": {
+    "sector": "Consumer Cyclical",
+    "industry": "Luxury Goods",
+    "en_name": "DOMAINE POWER"
+  }
+}
