@@ -31,7 +31,28 @@ def save_json(path: str, payload):
 
 
 def fetch_ggt_universe() -> dict[str, str]:
-    """Fetch full Southbound Stock Connect (港股通) list via AkShare; fallback to cache."""
+    """Load Southbound Stock Connect (港股通) list from universe_cache.json (supports list or dict)."""
+    cached = load_json(UNIVERSE_CACHE, None)
+    if cached:
+        universe = {}
+        # 兼容 [{"symbol": "00700.HK", "name": "騰訊控股"}, ...] 格式並自動轉 4 位數
+        if isinstance(cached, list):
+            for item in cached:
+                raw = str(item.get("symbol", "")).split(".")[0].strip()
+                name = str(item.get("name", "")).strip()
+                if raw.isdigit():
+                    universe[f"{int(raw):04d}.HK"] = name
+        # 兼容 {"0700.HK": "騰訊控股", ...} 格式
+        elif isinstance(cached, dict):
+            for k, v in cached.items():
+                raw = str(k).split(".")[0].strip()
+                if raw.isdigit():
+                    universe[f"{int(raw):04d}.HK"] = str(v).strip()
+        if len(universe) >= 100:
+            print(f"Loaded {len(universe)} tickers from {UNIVERSE_CACHE}.")
+            return universe
+
+    # 若無快取才嘗試用 AkShare 抓取
     try:
         df = ak.stock_hk_ggt_components_em()
         code_col = next(c for c in df.columns if "代码" in c or "code" in c.lower())
@@ -41,20 +62,16 @@ def fetch_ggt_universe() -> dict[str, str]:
             raw_code = str(row[code_col]).strip()
             if not raw_code.isdigit():
                 continue
-            yf_ticker = f"{int(raw_code):04d}.HK"
-            universe[yf_ticker] = str(row[name_col]).strip()
+            universe[f"{int(raw_code):04d}.HK"] = str(row[name_col]).strip()
         if len(universe) >= 100:
             save_json(UNIVERSE_CACHE, universe)
             print(f"Fetched {len(universe)} GGT constituents from AkShare.")
             return universe
     except Exception as e:
-        print(f"AkShare GGT fetch failed ({e}); loading cached universe.")
+        print(f"AkShare GGT fetch failed ({e}).")
 
-    cached = load_json(UNIVERSE_CACHE, {})
-    if cached:
-        print(f"Loaded {len(cached)} tickers from {UNIVERSE_CACHE}.")
-        return cached
-    raise RuntimeError("Failed to fetch GGT list and no universe_cache.json found.")
+    raise RuntimeError("Failed to fetch GGT list and no valid universe_cache.json found.")
+
 
 
 def fetch_single_meta(ticker: str) -> tuple[str, dict]:
